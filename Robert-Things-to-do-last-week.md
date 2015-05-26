@@ -3,9 +3,9 @@
 * make featured artist come from data base
 
 
-* ** about page**
-* ** feeder page**
-* ** from bradley**
+* about page
+* feeder page
+* from bradley
 
 
 * can log in with ‘password’
